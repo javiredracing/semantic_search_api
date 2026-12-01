@@ -11,7 +11,7 @@ anyio==4.15.1
     #   fastapi
     #   httpcore
     #   starlette
-bcrypt==4.1.2
+bcrypt==5.0.0
     # via fastapi-nano (pyproject.toml)
 black==26.10.1
     # via fastapi-nano (pyproject.toml)
