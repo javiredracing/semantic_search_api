@@ -90,7 +90,7 @@ pydantic-core==2.46.3
     # via pydantic
 pyproject-hooks==1.3.3
     # via build
-pytest==8.4.2
+pytest==9.2.0
     # via
     #   fastapi-nano (pyproject.toml)
     #   pytest-cov
