@@ -58,7 +58,7 @@ iniconfig==2.3.1
     # via pytest
 mypy==2.4.1
     # via fastapi-nano (pyproject.toml)
-mypy-extensions==1.1.0
+mypy-extensions==1.2.0
     # via
     #   black
     #   mypy
