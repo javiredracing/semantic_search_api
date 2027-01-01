@@ -68,7 +68,7 @@ packaging==26.4
     #   build
     #   gunicorn
     #   pytest
-passlib==1.7.4
+passlib==1.9.6
     # via fastapi-nano (pyproject.toml)
 pathspec==1.1.1
     # via black
